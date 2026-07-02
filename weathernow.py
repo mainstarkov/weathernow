@@ -6,9 +6,6 @@ import json
 import sys
 import urllib.request
 
-
-# ── Colors ───────────────────────────────────────────────────────────
-
 class C:
     RED     = "\033[91m"
     GREEN   = "\033[92m"
@@ -35,9 +32,6 @@ BANNER = f"""
 """
 
 W = 56
-
-# ── Weather icons ────────────────────────────────────────────────────
-
 WEATHER_ICONS = {
     0: ("☀️",  "Clear sky"),
     1: ("🌤",  "Mainly clear"),
@@ -64,9 +58,6 @@ WEATHER_ICONS = {
     96: ("⛈",  "Thunderstorm + hail"),
     99: ("⛈",  "Severe thunderstorm"),
 }
-
-
-# ── API helpers ──────────────────────────────────────────────────────
 
 def fetch_json(url: str) -> dict | None:
     try:
@@ -106,9 +97,6 @@ def get_weather(lat: float, lon: float) -> dict | None:
         f"precipitation_sum,wind_speed_10m_max"
         f"&timezone=auto&forecast_days=5"
     )
-
-
-# ── Box drawing ──────────────────────────────────────────────────────
 
 def box_top(title: str, icon: str, color: str):
     w = W - 2
@@ -157,9 +145,6 @@ def temp_color(temp: float) -> str:
     if temp <= 35:
         return C.RED
     return f"\033[91m"
-
-
-# ── Display ──────────────────────────────────────────────────────────
 
 def display_weather(location: dict, weather: dict):
     cur = weather.get("current", {})
@@ -218,9 +203,6 @@ def display_weather(location: dict, weather: dict):
         box_end(C.GREEN)
 
     print()
-
-
-# ── Entry point ──────────────────────────────────────────────────────
 
 def main():
     parser = argparse.ArgumentParser(prog="weathernow", description="Terminal weather app")
