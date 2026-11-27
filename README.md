@@ -16,3 +16,13 @@ python3 weathernow.py "New York"
 ```
 
 Лицензия MIT
+
+## Демо и адрес запуска
+
+[Открыть GitHub Pages](https://mainstarkov.github.io/weathernow/).
+
+Терминальная утилита, HTTP-порт не требуется.
+
+```sh
+python3 weathernow.py Moscow
+```
