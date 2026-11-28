@@ -1,5 +1,7 @@
 # 🌤️ WeatherNow
 
+**[Попробовать демо](https://mainstarkov.github.io/portfolio/play/?project=weathernow)**
+
 Прогноз погоды для выбранного города. Выводит текущие условия и прогноз через Open-Meteo.
 
 [Открыть демо](https://mainstarkov.github.io/weathernow/)
